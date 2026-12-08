@@ -5,7 +5,8 @@ A collection of competitive programming solutions and data structure practice in
 ## Contents
 | File | Practice |
 | --- | --- |
-| LinkedList.cpp | Linked list practice |
+| LinkedList.cpp | Linked list Implementation |
+| Stack.cpp      | Stack Implementation |
 | Problem2231A.cpp | Codeforces 2231A |
 | Problem2246A.cpp | Codeforces 2246A |
 | Problem2247A.cpp | Codeforces 2247A |
