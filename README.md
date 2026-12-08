@@ -1,4 +1,4 @@
-# Codeforces & C++ Practice
+# Codeforces & Data Structure
 
 A collection of competitive programming solutions and data structure practice in C++.
 
